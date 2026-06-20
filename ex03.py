@@ -1,3 +1,5 @@
+# Exercício para mostrar a tabuada de um número de 1 até 10.
+
 numTab = int(input('Digite um número para ver sua tabuada: '))
 
 

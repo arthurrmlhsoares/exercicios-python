@@ -1,3 +1,5 @@
+# Exercício que, ao ser executado, mostra os números de 0 até 10.
+
 def contarAteDez():
     for numero in range (0,11):
         print(numero)

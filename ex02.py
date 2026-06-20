@@ -1,3 +1,7 @@
+# Exercício que ao digitar um número, soma todos os anteriores até ele.
+
+# Exemplo: Se digitar 5, a saída será 15, pois: 1 + 2 + 3 + 4 + 5 = 15.
+
 numero = int(input('Digite um número: '))
 
 soma = 0

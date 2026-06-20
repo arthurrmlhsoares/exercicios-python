@@ -1,3 +1,7 @@
+# Exercício que pede para o usuário digitar um valor para o saque, e depois mostra quantas notas de cada valor serão necessárias para formar esse saque.
+
+# Exemplo: Se o usuário digitar 387, vai aparecer: Notas de 100: 3; Notas de 50: 1; Notas de 20: 1; Notas de 10: 1; Notas de 1: 7.
+
 saque = int(input('Digite o valor do saque: '))
 
 for nota in[100, 50, 20, 10, 1]:

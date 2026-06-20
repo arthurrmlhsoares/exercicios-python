@@ -1,3 +1,5 @@
+# Exercício que pede para o usuário digitar 10 números, e ao final, mostrará quais números que o usuário digitou eram pares, ímpares, positivos ou negativos.
+
 numPar = 0
 numImpar = 0
 numPositivo = 0 

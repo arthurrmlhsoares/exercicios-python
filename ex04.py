@@ -1,3 +1,5 @@
+# Exercício que mostra uma contagem regressiva começando em 10.
+
 def contagemRegressiva():
     for contador in range(10, -1, - 1):
         print(contador)

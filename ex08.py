@@ -1,3 +1,5 @@
+# Exercício que pede para o usuário digitar 5 números, e ao final, mostrará qual foi o maior número que o usuário digitou.
+
 num = 0
 
 for contador in range(5):

@@ -1,3 +1,5 @@
+# Exercício que pede para o usuário tentar adivinhar o número secreto, caso ele erre, o programa dirá para ele tentar novamente até acertar.
+
 numSecret = 11
 
 def adivinharNumero():
